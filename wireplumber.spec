@@ -7,7 +7,7 @@ Name:       wireplumber
 Version:    0.5.21
 Release:    2
 Summary:    A modular session/policy manager for PipeWire
-
+Group:      Multimedia/Sound
 License:    MIT
 URL:        https://pipewire.pages.freedesktop.org/wireplumber/
 Source0:    https://gitlab.freedesktop.org/pipewire/%{name}/-/archive/%{version}/%{name}-%{version}.tar.bz2
