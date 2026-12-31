@@ -5,7 +5,7 @@
 
 Name:       wireplumber
 Version:    0.5.21
-Release:    1
+Release:    2
 Summary:    A modular session/policy manager for PipeWire
 
 License:    MIT
